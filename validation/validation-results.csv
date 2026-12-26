@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input: reset=0 enable=1 a=1 b=1",1,1,PASS,"simulation_log.txt line V1"
+T02,"Missing input: input_a unknown (x), enable=1 b=1",x (unknown; not replaced by 0 or 1),x,PASS,"simulation_log.txt line V2"
+T03,"Constraint violation: 2 ns reset pulse between clock edges",1 (pulse ignored),1,PASS,"simulation_log.txt line V3"
